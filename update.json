@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "applicationId": "com.calisxtreme.app",
+  "enabled": true,
+  "latestVersionCode": 21,
+  "latestVersionName": "2.0.7",
+  "apkUrl": "https://github.com/DennyXimenes/calisxtreme-atualizacoes/releases/download/v2.0.7/Calisxtreme-2.0.7-assinado.apk",
+  "apkSha256": "986616398d1bd5315b62a94b586137e8ac57c61ce23a1d767d8a736a60cd094b",
+  "releaseNotes": "Nova interface para criar publicacoes.; Publicacoes com fotos.; Contador de caracteres.; Rascunhos salvos no celular.; Privacidade: publico ou so seguidores.; Publicacao de corridas do historico.; Novo visual das publicacoes.; Edicao e exclusao de publicacoes.; GPS, Firebase e historico preservados.",
+  "publishedAt": "2026-11-04T15:03:48Z"
+}
